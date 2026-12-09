@@ -1,0 +1,7 @@
+image,issue,status,reason,reviewer
+d22_wb01.jpg,Pose S3 chưa đủ căn cứ đặt skeleton,confirmed,Ảnh quá tối để xác nhận đủ điểm visible và một mốc đầu,Bạch Sỹ Núi
+d22_wb11.jpg,E_SEAT_LAYOUT trên faf3e914a3845084-b1,fixed,Đã đổi S1 thành S3 theo vị trí hông người ngồi bên trái ảnh,Bạch Sỹ Núi
+d22_wb15.jpg,R_CHILD_REVIEW_FLAG trên 1d68e48fb28ae4c4-b1,fixed,Trẻ ngồi trên ghế trẻ bên phải ảnh và bản after đã bật can_review,Bạch Sỹ Núi
+d22_wb17.jpg,R_CHILD_REVIEW_FLAG trên 6ff1d6acf6ed5832-b3,fixed,Trẻ ngồi trên ghế trẻ bên trái ảnh và bản after đã bật can_review,Bạch Sỹ Núi
+d22_wb18.jpg,R_CHILD_REVIEW_FLAG trên 7056a4b8651142f5-b1,fixed,Trẻ ngồi trong ghế sơ sinh bên trái ảnh và bản after đã bật can_review,Bạch Sỹ Núi
+d22_wb05.jpg,Cờ occluded của box trẻ 34a27eb5dca8b327-b2,fixed,Thanh ghế che một phần mặt trẻ nên đã bật occluded trong CVAT và xác nhận lại trên XML after,Codex (đối chiếu ảnh và XML)

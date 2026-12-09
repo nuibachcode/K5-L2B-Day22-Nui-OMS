@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,XML after có box person cho trẻ ở d22_wb13.jpg (S3) và d22_wb20.jpg (S5).,Bạch Sỹ Núi
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,Ghế trẻ trống ở d22_wb06.jpg và d22_wb07.jpg có box child_seat tại S3.,Bạch Sỹ Núi
+3,Seat đúng seat map và trùng ghế có lý do?,yes,d22_wb11.jpg đã đổi S1 thành S3. Checker after không còn E_SEAT_LAYOUT.,Bạch Sỹ Núi
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,Các box trẻ ở d22_wb15.jpg / d22_wb17.jpg / d22_wb18.jpg đã bật can_review trong after.,Bạch Sỹ Núi
+5,Belt khớp bằng chứng nhìn thấy?,yes,Box trẻ ở d22_wb05.jpg có belt=unknown. Thanh ghế che qua mặt và vùng dây khó quan sát.,Bạch Sỹ Núi
+6,Item đủ cỡ và không phải bộ phận xe?,yes,Hộp carton bên phải d22_wb13.jpg là item ở S5 với cạnh ngắn của box là 241 px.,Bạch Sỹ Núi
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,Thanh ghế che một phần mặt trẻ ở d22_wb05.jpg. Box person ôm phần nhìn thấy và bản after đã lưu occluded=1.,Bạch Sỹ Núi
+8,Đã lưu và export XML đủ thuộc tính?,yes,OMS after có 20 ảnh và 39 box. Pose after có 8 ảnh và 9 skeleton. Checker có 0 ERROR.,Codex (đối chiếu XML)
